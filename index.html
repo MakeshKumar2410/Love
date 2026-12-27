@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Surprise For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="background-glow"></div>
+    <div id="floating-container"></div>
+
+    <!-- Music -->
+    <audio id="music" loop>
+        <source src="assets/love-song.mpeg" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+        ♫ Music
+    </button>
+
+    <!-- Welcome Screen -->
+    <section class="screen active" id="welcome">
+        <div class="welcome-content">
+
+            <div class="small-heart">♡</div>
+
+            <p class="top-text">A LITTLE SURPRISE FOR YOU</p>
+
+            <h1>Hello, Beautiful! <span>💙</span></h1>
+
+            <p class="subtitle">
+                I have something special to tell you...
+            </p>
+
+            <div class="envelope" onclick="startJourney()">
+                <div class="envelope-back"></div>
+                <div class="letter">
+                    <span>💌</span>
+                    <p>For You</p>
+                </div>
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-heart">♥</div>
+            </div>
+
+            <p class="click-text">Tap the letter to open ❤️</p>
+
+        </div>
+    </section>
+
+
+    <!-- Questions Screen -->
+    <section class="screen" id="questions">
+
+        <div class="content-card">
+
+            <p class="top-text">JUST A FEW QUESTIONS 💕</p>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <p class="question-count" id="questionCount">Question 1 of 4</p>
+
+            <div class="question-icon">💗</div>
+
+            <h2 id="questionText">
+                Do you believe in unexpected surprises?
+            </h2>
+
+            <div class="answer-buttons" id="answerButtons">
+                <button onclick="answerQuestion('Yes')">Yes 💙</button>
+                <button onclick="answerQuestion('Of course')">Of course! 🥰</button>
+            </div>
+
+            <p class="response-text" id="responseText"></p>
+
+        </div>
+    </section>
+
+
+    <!-- Her Photo Screen -->
+    <section class="screen" id="photoScreen">
+
+        <div class="photo-content">
+
+            <p class="top-text">SOMEONE SPECIAL ✨</p>
+
+            <h1>My Favourite Person</h1>
+
+            <div class="photo-frame">
+                <div class="photo-glow"></div>
+
+                <img src="assets/her-photo.jpeg"
+                     alt="Someone special"
+                     class="her-photo">
+
+                <span class="photo-heart heart-one">💗</span>
+                <span class="photo-heart heart-two">💕</span>
+                <span class="photo-heart heart-three">🦋</span>
+                <span class="photo-heart heart-four">✨</span>
+            </div>
+
+            <h2 class="love-caption">
+                You are my favourite notification,
+                my favourite smile, and my favourite person. 💙
+            </h2>
+
+            <p class="photo-description">
+                Sometimes one person can make an ordinary day
+                feel extraordinary. You are that person.
+            </p>
+
+            <button class="main-btn" onclick="showLetter()">
+                Read Something Special 💌
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- Love Letter Screen -->
+    <section class="screen" id="letterScreen">
+
+        <div class="letter-card">
+
+            <div class="letter-decoration">💌</div>
+
+            <p class="top-text">A LETTER FROM MY HEART</p>
+
+            <h1>Dear Beautiful,</h1>
+
+            <p id="typedMessage" class="typed-message"></p>
+
+            <div class="letter-bottom">With lots of love, ❤️</div>
+
+            <button class="main-btn" id="letterNext" onclick="showProposal()" style="display:none">
+                One Last Question... 💍
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- Proposal Screen -->
+    <section class="screen" id="proposal">
+
+        <div class="proposal-content">
+
+            <div class="ring">💍</div>
+
+            <p class="top-text">THIS IS THE MOMENT...</p>
+
+            <h1 class="proposal-title">
+                I Have One Question!
+            </h1>
+
+            <div class="big-heart">❤️</div>
+
+            <h2>
+                Will you be mine forever?
+            </h2>
+
+            <p class="proposal-description">
+                I don't promise a perfect life,
+                but I promise to make every moment special
+                with love, care and happiness.
+            </p>
+
+            <div class="proposal-buttons">
+                <button class="yes-btn" onclick="sayYes()">
+                    YES! ❤️
+                </button>
+
+                <button class="no-btn" onclick="sayNo()">
+                    Let me think 🤭
+                </button>
+            </div>
+
+            <p id="proposalResponse"></p>
+
+        </div>
+    </section>
+
+
+    <!-- Final Celebration -->
+    <section class="screen" id="celebration">
+
+        <div class="celebration-content">
+
+            <div class="celebration-hearts">💙💗💖</div>
+
+            <h1>Yaaaaay!!! 🥹❤️</h1>
+
+            <h2>You just made my world more beautiful!</h2>
+
+            <div class="final-photo">
+                <img src="assets/her-photo.jpeg" alt="My special person">
+            </div>
+
+            <p class="final-message">
+                Here's to more smiles, silly conversations,
+                beautiful memories and countless moments together.
+
+                <br><br>
+
+                You are special to me. Today, tomorrow
+                and every day. ❤️
+            </p>
+
+            <div class="forever">I LOVE YOU! 💍</div>
+
+            <p class="signature">Made with all my heart 💙</p>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
